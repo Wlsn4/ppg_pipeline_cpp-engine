@@ -1,5 +1,7 @@
 # ppg_pipeline
 
+Code for my Meng 3rd Year project
+
 Zero-dependency, pure-Python PPG signal processing pipeline with optional 3-axis accelerometer motion mitigation, VPG/APG derivatives, HR/PRV/SpO2 metrics, and an optional C++ engine (`cpp/`).
 
 ## Quick Setup
